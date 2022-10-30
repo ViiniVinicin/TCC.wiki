@@ -27,4 +27,4 @@
 
 ### Dentro da opção "Listar Clientes", abrirá uma tabela que mostra todos os clientes cadastrados no sistema, seus dados e terão botões auxiliares que ajuda o administrador a editar, excluir e gerar um agendamento de serviço para cada cliente listado na tabela.
 
-![image](https://user-images.githubusercontent.com/98802533/198865473-562f4f85-eb00-4e33-864e-a3ee5b5179e3.png)
+![image](https://user-images.githubusercontent.com/98802533/198865561-e7694c6d-8db3-4ae1-9dcc-e80b56054048.png)
