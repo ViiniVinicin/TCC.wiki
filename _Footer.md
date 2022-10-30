@@ -28,3 +28,27 @@
 ### Dentro da opção "Listar Clientes", abrirá uma tabela que mostra todos os clientes cadastrados no sistema, seus dados e terão botões auxiliares que ajuda o administrador a editar, excluir e gerar um agendamento de serviço para cada cliente listado na tabela.
 
 ![image](https://user-images.githubusercontent.com/98802533/198865561-e7694c6d-8db3-4ae1-9dcc-e80b56054048.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Ao clicar em "Editar", o administrador poderá alterar os dados do cliente em um formulário com os novos dados.
+
+![image](https://user-images.githubusercontent.com/98802533/198865659-5073cff7-bce9-4411-804a-d4dd19262d5f.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Quando o administrador clicar no botão de "Agendamento", será redirecionado a um formulário de cadastro de agendamento para aquele cliente, onde terá que preencher os dados do serviço desejado.
+
+![image](https://user-images.githubusercontent.com/98802533/198865637-3bb9a7b4-1de4-4119-a0b9-6d07d57cf129.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Depois de gerar um agendamento, poderá ser listado todos os agendamentos de todos os clientes e também com seus botões de editar, excluir e gerar um orçamento.
+
+![image](https://user-images.githubusercontent.com/98802533/198865703-6a68c0db-b583-4915-b549-c6711f33ffb3.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
