@@ -23,6 +23,13 @@
 
 ![image](https://user-images.githubusercontent.com/98802533/198865433-34347e14-e6f6-4e2f-b84d-2f85dc75c16b.png)
 
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Dentro da opção "Listar Administradores" exibirá uma lista com os dados de todos os administradores cadastrados no sistema.
+
+![image](https://user-images.githubusercontent.com/98802533/198865921-b3e0f3bd-5b61-4d40-9b66-fcd2aaaac0db.png)
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Dentro da opção "Listar Clientes", abrirá uma tabela que mostra todos os clientes cadastrados no sistema, seus dados e terão botões auxiliares que ajuda o administrador a editar, excluir e gerar um agendamento de serviço para cada cliente listado na tabela.
@@ -49,6 +56,19 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+### Ao clicar em "Orçamento", abrirá um formulário de cadastro de orçamento caso o cliente não tenha um orçamento para o serviço agendado.
 
+![image](https://user-images.githubusercontent.com/98802533/198865766-52c03583-c127-4690-b55c-431388f7b577.png)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Após cadastrar um orçamento, será listado o orçamento do cliente com as opções de editar, excluir e gerar uma ordem de serviço
+
+![image](https://user-images.githubusercontent.com/98802533/198865860-dcc310b7-c9e0-477e-96f4-4d751476a2d6.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Este é o modelo de ordem de serviço que é criado para cada serviço criado no sistema.
+
+![image](https://user-images.githubusercontent.com/98802533/198865890-5883c2c8-36c8-4070-aca3-65b1237f9e0d.png)
+
