@@ -15,7 +15,7 @@
 ### Listar - Remos as opções de: Listar Clientes, Listar Agendamentos, Listar Orçamentos, Listar Administradores.
 ### Sair - O administrador encerra a sessão no sistema.
 
-![image](https://user-images.githubusercontent.com/98802533/198865060-d009f5f5-f1bd-48dc-90e9-a293e4b154ca.png)
+![image](https://user-images.githubusercontent.com/98802533/198865525-c14042b7-b493-4959-916f-8f7f3b3ad097.png)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
