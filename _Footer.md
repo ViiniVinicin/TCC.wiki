@@ -11,5 +11,7 @@
 
 ### Depois de Logado, o Administrador terá as opções no canto superior direito, dentre elas:
 
+![image](https://user-images.githubusercontent.com/98802533/198865060-d009f5f5-f1bd-48dc-90e9-a293e4b154ca.png)
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
+
